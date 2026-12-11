@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Portada del video explicativo de Vygraph">
+  <rect width="1280" height="720" rx="32" fill="#F4F8F7"/>
+  <rect x="96" y="84" width="1088" height="552" rx="28" fill="#FFFFFF" stroke="#DDE8E3" stroke-width="4"/>
+  <rect x="160" y="162" width="336" height="224" rx="28" fill="#4F5F80"/>
+  <rect x="548" y="168" width="376" height="24" rx="12" fill="#4F5F80"/>
+  <rect x="548" y="214" width="302" height="18" rx="9" fill="#DDE8E3"/>
+  <rect x="548" y="250" width="260" height="18" rx="9" fill="#DDE8E3"/>
+  <circle cx="640" cy="468" r="86" fill="#B8D2CB"/>
+  <path d="M602 430l56 38-56 38z" fill="#1A161A"/>
+</svg>

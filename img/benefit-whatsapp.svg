@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Integración con WhatsApp">
+  <rect width="120" height="120" rx="28" fill="#F4F8F7"/>
+  <circle cx="60" cy="60" r="34" fill="#B8D2CB"/>
+  <path d="M46 78l4-12c-2-4-2-8 1-12 3-4 8-7 13-7 8 0 14 6 15 14 1 6-2 11-7 15l-3 3-2 5-8-2-2-2-2-5 2-4" fill="#4F5F80"/>
+</svg>

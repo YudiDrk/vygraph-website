@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Captura de pantalla del caso de éxito 2">
+  <rect width="640" height="420" rx="28" fill="#F7FAF9"/>
+  <rect x="42" y="36" width="556" height="348" rx="24" fill="#FFFFFF" stroke="#DDE8E3" stroke-width="3"/>
+  <rect x="76" y="70" width="188" height="18" rx="9" fill="#4F5F80"/>
+  <rect x="76" y="104" width="136" height="14" rx="7" fill="#DDE8E3"/>
+  <rect x="76" y="142" width="488" height="182" rx="20" fill="#F4F8F7"/>
+  <rect x="110" y="172" width="182" height="122" rx="18" fill="#4F5F80"/>
+  <rect x="326" y="172" width="178" height="16" rx="8" fill="#B8D2CB"/>
+  <rect x="326" y="202" width="142" height="14" rx="7" fill="#DDE8E3"/>
+  <rect x="326" y="232" width="168" height="14" rx="7" fill="#DDE8E3"/>
+</svg>

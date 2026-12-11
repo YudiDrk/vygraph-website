@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 72" role="img" aria-label="Logo Vygraph">
+  <rect x="8" y="10" width="52" height="52" rx="14" fill="#4F5F80"/>
+  <path d="M28 44V24h10l8 10 8-10h10v20h-8V34l-6 8h-6l-6-8v10z" fill="#FFFFFF"/>
+  <text x="78" y="34" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700" fill="#1A161A">Vygraph</text>
+  <text x="78" y="56" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="3" fill="#4F5F80">DESARROLLO WEB</text>
+</svg>
